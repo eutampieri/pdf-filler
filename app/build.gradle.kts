@@ -9,8 +9,8 @@ val logback_version: String by project
 
 plugins {
     // Apply the org.jetbrains.kotlin.jvm Plugin to add support for Kotlin.
-    id("org.jetbrains.kotlin.jvm") version "2.4.21"
-    id("io.ktor.plugin") version "3.6.1"
+    id("org.jetbrains.kotlin.jvm") version "2.5.0"
+    id("io.ktor.plugin") version "3.6.3"
 
     // Apply the application plugin to add support for building a CLI application in Java.
     application
@@ -29,10 +29,10 @@ repositories {
 }
 
 dependencies {
-    implementation("io.ktor:ktor-server-core-jvm:3.6.1")
-    implementation("io.ktor:ktor-server-netty-jvm:3.6.1")
-    implementation("io.ktor:ktor-server-status-pages-jvm:3.6.1")
-    implementation("io.ktor:ktor-server-default-headers-jvm:3.6.1")
+    implementation("io.ktor:ktor-server-core-jvm:3.6.3")
+    implementation("io.ktor:ktor-server-netty-jvm:3.6.3")
+    implementation("io.ktor:ktor-server-status-pages-jvm:3.6.3")
+    implementation("io.ktor:ktor-server-default-headers-jvm:3.6.3")
     implementation("ch.qos.logback:logback-classic:$logback_version")
         implementation("5024297:pdftk-all:3.3.3")
     // Use the Kotlin JUnit 5 integration.
